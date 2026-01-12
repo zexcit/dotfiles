@@ -1,0 +1,12 @@
+# Внутри dotfiles/.gitignore
+.config/*/cache/
+.config/*/Cache/
+.config/hypr/hyprland.conf.bak
+.config/nvim/lazy/
+.config/nvim/undodir/
+.config/nvim/shada/
+.config/nvim/swap/
+**/__pycache__/
+**/.cache/
+**/node_modules/
+**/.venv/
